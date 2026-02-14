@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FramHire - Freelance V2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo">FrameHire<span>.</span></a>
+        <nav class="nav-links">
+            <a href="#" class="nav-link">Explore</a>
+            <a href="#" class="nav-link">English</a>
+            <a href="#" class="nav-link">Become a Seller</a>
+            <a href="#" class="nav-link">Sign in</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Our freelancers<br>will take it from here</h1>
+
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search for any service...">
+                <button class="search-icon-btn">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="hero-tags">
+                <span>Popular:</span>
+                <a href="#" class="tag">Website Development</a>
+                <a href="#" class="tag">Architecture & Interior Design</a>
+                <a href="#" class="tag">UGC Videos</a>
+                <a href="#" class="tag">Video Editing</a>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="services-stripe">
+        <div class="services-container">
+
+            <div class="service-item">
+                <img src="https://cdns.iconmonstr.com/wp-content/releases/preview/2012/240/iconmonstr-pen-15.png"
+                    alt="Design" class="service-icon" style="opacity: 0.7;">
+                <span class="service-label">Graphics & <br>Design</span>
+            </div>
+
+            <div class="service-item">
+                <img src="https://cdns.iconmonstr.com/wp-content/releases/preview/2012/240/iconmonstr-video-camera-10.png"
+                    alt="Video" class="service-icon" style="opacity: 0.7;">
+                <span class="service-label">Video & <br>Animation</span>
+            </div>
+
+
+            <div class="service-item">
+                <img src="https://cdns.iconmonstr.com/wp-content/releases/preview/2012/240/iconmonstr-sound-wave-1.png"
+                    alt="Music" class="service-icon" style="opacity: 0.7;">
+                <span class="service-label">Music & <br>Audio</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="popular-services">
+        <h2>Popular services</h2>
+        <div id="react-root"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel" src="App.js"></script>
+
+</body>
+
+</html>
